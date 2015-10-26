@@ -2,7 +2,7 @@ Welcome to the NetworkStateMonitor wiki!
 
 # Usage：
 
-1、Copy java files in src folder；
+1、Copy java files, in src folder, to your project；
 
 2、In your AndroidManifest.xml:
 
