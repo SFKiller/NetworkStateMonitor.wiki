@@ -16,4 +16,5 @@ Welcome to the NetworkStateMonitor wiki!
         </receiver>
 
 3、Where you want to monitor network state, like an activity, just do like this:
+
         NetworkStateReceiver.handlerList.add(context);
