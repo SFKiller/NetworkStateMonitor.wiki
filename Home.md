@@ -3,6 +3,7 @@ Welcome to the NetworkStateMonitor wiki!
 # Usage：
 
 1、Copy java files in src folder；
+
 2、In your AndroidManifest.xml:
 
         <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
